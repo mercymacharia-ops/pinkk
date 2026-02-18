@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Pink Sanctuary</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Bubbles -->
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"> Pink Sanctuary</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#">Services</a>
+                    <div class="dropdown-content">
+                        <a href="services-pregnancy-testing.html">Pregnancy Testing</a>
+                        <a href="services-miscarriage.html">Miscarriage Support</a>
+                        <a href="services-abortion.html">Abortion Services</a>
+                        <a href="services-ultrasound.html">Ultrasound Scans</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Contact Pink Sanctuary</h1>
+        <p>Get in Touch - We're Here to Help</p>
+    </div>
+
+    <div class="container contact-section">
+        <div class="contact-intro">
+            <h2>Reach Out To Us Today</h2>
+            <p>Whether you have questions about our services, need consultation, or just want to talk, Pink Sanctuary is here for you. Your privacy and confidentiality are guaranteed.</p>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Quick Contact -->
+            <div class="contact-box">
+                <h3>💬 WhatsApp Chat</h3>
+                <p>The fastest way to reach us! Chat with our team for confidential guidance and support.</p>
+                <p><strong>Phone: 0754 992 604</strong></p>
+                <button class="contact-btn" onclick="window.open('https://wa.me/254754992604', '_blank')">
+                    Start WhatsApp Chat
+                </button>
+            </div>
+
+            <!-- Phone Call -->
+            <div class="contact-box">
+                <h3>📞 Phone Call</h3>
+                <p>Call us directly for immediate assistance and consultation.</p>
+                <p><strong>Phone: 0754 992 604</strong></p>
+                <button class="contact-btn" onclick="window.location.href='tel:0754992604'">
+                    Call Now
+                </button>
+            </div>
+
+            <!-- Booking -->
+            <div class="contact-box">
+                <h3>📅 Book Appointment</h3>
+                <p>Schedule a consultation or procedure appointment at your convenience.</p>
+                <button class="contact-btn" onclick="openBookingModal()">
+                    Book Consultation
+                </button>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-box">
+                <h3>📧 Email</h3>
+                <p>Send us an email with your questions or concerns.</p>
+                <p><strong>info@pinksanctuary.ke</strong></p>
+                <button class="contact-btn" onclick="window.location.href='mailto:info@pinksanctuary.ke'">
+                    Send Email
+                </button>
+            </div>
+        </div>
+
+        <h2>Quick Contact Options By Service</h2>
+        <div class="service-contact-grid">
+            <div class="service-contact">
+                <h3>🧪 Pregnancy Testing Inquiries</h3>
+                <p>Questions about pregnancy tests, ordering, or results?</p>
+                <button class="service-btn" onclick="window.open('https://wa.me/254754992604?text=I%20have%20pregnancy%20testing%20questions', '_blank')">
+                    Chat About Testing
+                </button>
+            </div>
+
+            <div class="service-contact">
+                <h3>💕 Miscarriage Support</h3>
+                <p>Need emotional or medical support for miscarriage?</p>
+                <button class="service-btn" onclick="window.open('https://wa.me/254754992604?text=I%20need%20miscarriage%20support', '_blank')">
+                    Get Support
+                </button>
+            </div>
+
+            <div class="service-contact">
+                <h3>💊 Abortion Services</h3>
+                <p>Confidential consultation about abortion services?</p>
+                <button class="service-btn" onclick="window.open('https://wa.me/254754992604?text=I%20need%20abortion%20services%20consultation', '_blank')">
+                    Chat About Services
+                </button>
+            </div>
+
+            <div class="service-contact">
+                <h3>🔍 Ultrasound Scans</h3>
+                <p>Want to book an ultrasound or have questions?</p>
+                <button class="service-btn" onclick="window.open('https://wa.me/254754992604?text=I%20want%20to%20book%20an%20ultrasound%20scan', '_blank')">
+                    Book Scan
+                </button>
+            </div>
+
+            <div class="service-contact">
+                <h3>💖 General Consultation</h3>
+                <p>General questions or need guidance?</p>
+                <button class="service-btn" onclick="window.open('https://wa.me/254754992604?text=I%20need%20general%20reproductive%20health%20guidance', '_blank')">
+                    Start Consultation
+                </button>
+            </div>
+
+            <div class="service-contact">
+                <h3>📦 Product Ordering</h3>
+                <p>Want to order medical products?</p>
+                <button class="service-btn" onclick="window.open('https://wa.me/254754992604?text=I%20want%20to%20order%20medical%20products', '_blank')">
+                    Order Products
+                </button>
+            </div>
+        </div>
+
+        <h2>Our Response Times</h2>
+        <div class="info-box">
+            <ul class="checklist">
+                <li>✓ <strong>WhatsApp:</strong> Usually respond within 1-2 hours</li>
+                <li>✓ <strong>Phone Calls:</strong> Answered during business hours</li>
+                <li>✓ <strong>Email:</strong> Response within 24 hours</li>
+                <li>✓ <strong>Urgent Matters:</strong> Available for emergency consultation</li>
+            </ul>
+        </div>
+
+        <h2>Booking a Consultation Form</h2>
+        <form onsubmit="submitContactForm(event)" class="contact-form">
+            <h3>Fill in your details below</h3>
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your full name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="your@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="0754 992 604">
+            </div>
+
+            <div class="form-group">
+                <label for="service">Service Needed *</label>
+                <select id="service" name="service" required>
+                    <option value="">-- Select a Service --</option>
+                    <option value="pregnancy">Pregnancy Testing</option>
+                    <option value="miscarriage">Miscarriage Support</option>
+                    <option value="abortion">Abortion Services</option>
+                    <option value="early-term">Early-Term Abortion Consultation</option>
+                    <option value="late-term">Late-Term Abortion Consultation</option>
+                    <option value="ultrasound">Ultrasound Scan</option>
+                    <option value="general">General Consultation</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message / Questions</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about your situation or ask your question (optional)"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox">
+                    <input type="checkbox" required>
+                    I understand this information will be kept confidential
+                </label>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Consultation Request</button>
+        </form>
+
+        <h2>Why Contact Pink Sanctuary?</h2>
+        <div class="why-contact">
+            <div class="reason">
+                <h3>🔒 Complete Privacy</h3>
+                <p>Your information is 100% confidential. We never share personal details.</p>
+            </div>
+            <div class="reason">
+                <h3>💜 Non-Judgmental Support</h3>
+                <p>We provide compassionate, judgment-free guidance for any situation.</p>
+            </div>
+            <div class="reason">
+                <h3>✓ Expert Advice</h3>
+                <p>Our team provides medically-verified information and professional guidance.</p>
+            </div>
+            <div class="reason">
+                <h3>⏰ Available Always</h3>
+                <p>Reach us anytime you need support and guidance.</p>
+            </div>
+        </div>
+
+        <h2>Important Notes</h2>
+        <div class="important-box">
+            <p><strong>📞 For Emergencies:</strong> If you're experiencing a medical emergency, please call emergency services (ambulance 999) or go to the nearest hospital immediately.</p>
+            <p><strong>🔐 Your Privacy:</strong> All conversations are confidential. We do not share information with anyone without your consent.</p>
+            <p><strong>📍 Our Location:</strong> We serve women across Kenya. Our consultations can be done via WhatsApp, phone, or in-person depending on your needs.</p>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeBookingModal()">&times;</button>
+            <h2>Book a Consultation</h2>
+            <form onsubmit="submitBooking(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="tel" placeholder="Your Phone Number" required>
+                <select required>
+                    <option value="">Select Service</option>
+                    <option value="pregnancy">Pregnancy Testing</option>
+                    <option value="miscarriage">Miscarriage Support</option>
+                    <option value="abortion">Abortion Services</option>
+                    <option value="ultrasound">Ultrasound Scan</option>
+                    <option value="general">General Consultation</option>
+                </select>
+                <textarea placeholder="Tell us a bit about your situation (optional)" rows="4"></textarea>
+                <button type="submit" class="submit-btn">Book Consultation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>💖 Pink Sanctuary</h3>
+                <p>Empowering women with trusted reproductive health information and support across Kenya.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services-pregnancy-testing.html">Pregnancy Testing</a></li>
+                    <li><a href="services-miscarriage.html">Miscarriage Support</a></li>
+                    <li><a href="services-abortion.html">Abortion Services</a></li>
+                    <li><a href="services-ultrasound.html">Ultrasound Scans</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📞 WhatsApp: 0754 992 604</p>
+                <p>📧 Email: info@pinksanctuary.ke</p>
+                <p>📍 Kenya</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pink Sanctuary. All rights reserved.</p>
+            <p class="disclaimer-footer">This website is dedicated to providing general reproductive health information relevant to women and girls in Kenya. The content shared on this platform is intended strictly for educational and informational purposes. Please consult a qualified healthcare professional for personalized medical advice. <a href="about.html#disclaimer">Read full disclaimer</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Sanctuary - Women's Reproductive Health in Kenya</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Bubbles -->
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"> Pink Sanctuary</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#">Services</a>
+                    <div class="dropdown-content">
+                        <a href="services-pregnancy-testing.html">Pregnancy Testing</a>
+                        <a href="services-miscarriage.html">Miscarriage Support</a>
+                        <a href="services-abortion.html">Abortion Services</a>
+                        <a href="services-ultrasound.html">Ultrasound Scans</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Pink Sanctuary</h1>
+            <p>Your Safe Space for Reproductive Health in Kenya</p>
+            <p class="hero-subtitle">Private • Confidential • Trusted Guidance</p>
+            <div class="cta-buttons">
+                <button class="cta-btn primary" onclick="window.open('https://wa.me/254754992604?text=Hello,%20I%20need%20reproductive%20health%20guidance', '_blank')">
+                    💬 Chat on WhatsApp
+                </button>
+                <button class="cta-btn secondary" onclick="scrollToSection('services')">
+                    📖 Learn More
+                </button>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <h2>Our Mission</h2>
+            <p>At Cater For Women (Pink Sanctuary), we believe every woman deserves privacy, safety, and accurate information about her reproductive health. We empower women across Kenya with trusted guidance, accessible services, and discreet support.</p>
+            <div class="mission-cards">
+                <div class="card">
+                    <h3>🔒 Private & Confidential</h3>
+                    <p>Your information is 100% confidential. We respect your privacy completely.</p>
+                </div>
+                <div class="card">
+                    <h3>✅ Trusted & Verified</h3>
+                    <p>We only provide products and services from reliable medical sources.</p>
+                </div>
+                <div class="card">
+                    <h3>📚 Accurate Information</h3>
+                    <p>Step-by-step guidance to protect your health and well-being.</p>
+                </div>
+                <div class="card">
+                    <h3>📍 Available Nationwide</h3>
+                    <p>Get support wherever you are in Kenya, any time you need it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>🏠 Home Pregnancy Testing</h3>
+                    <p>Get accurate results in the privacy of your home with our trusted test kits.</p>
+                    <button class="service-btn" onclick="window.location.href='services-pregnancy-testing.html'">Learn More</button>
+                </div>
+                <div class="service-item">
+                    <h3>💊 Abortion Support</h3>
+                    <p>Safe, discreet, and medically verified guidance for women in need.</p>
+                    <button class="service-btn" onclick="window.location.href='services-abortion.html'">Learn More</button>
+                </div>
+                <div class="service-item">
+                    <h3>❤️ Miscarriage Support</h3>
+                    <p>Emotional and medical support to help you heal safely through your journey.</p>
+                    <button class="service-btn" onclick="window.location.href='services-miscarriage.html'">Learn More</button>
+                </div>
+                <div class="service-item">
+                    <h3>🔍 Ultrasound Scans</h3>
+                    <p>Professional ultrasound services for pregnancy confirmation and monitoring.</p>
+                    <button class="service-btn" onclick="window.location.href='services-ultrasound.html'">Learn More</button>
+                </div>
+                <div class="service-item">
+                    <h3>📞 Confidential Consultations</h3>
+                    <p>Talk to our healthcare professionals via WhatsApp or online booking.</p>
+                    <button class="service-btn" onclick="openBookingModal()">Book Now</button>
+                </div>
+                <div class="service-item">
+                    <h3>💊 Medical Products</h3>
+                    <p>Trusted medical products sourced from reliable suppliers.</p>
+                    <button class="service-btn" onclick="window.open('https://wa.me/254754992604?text=I%20want%20to%20order%20medical%20products', '_blank')">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Action Buttons -->
+    <section class="quick-actions">
+        <div class="container">
+            <h2>Get Started Today</h2>
+            <div class="action-buttons">
+                <button class="action-btn" onclick="window.open('https://wa.me/254754992604?text=I%20need%20pregnancy%20testing%20consultation', '_blank')">
+                    🧪 Pregnancy Test Consultation
+                </button>
+                <button class="action-btn" onclick="window.open('https://wa.me/254754992604?text=I%20need%20abortion%20services%20consultation', '_blank')">
+                    💊 Abortion Services Consultation
+                </button>
+                <button class="action-btn" onclick="window.open('https://wa.me/254754992604?text=I%20need%20miscarriage%20support', '_blank')">
+                    💕 Miscarriage Support Services
+                </button>
+                <button class="action-btn" onclick="openBookingModal()">
+                    📅 Book Consultation
+                </button>
+                <button class="action-btn" onclick="window.open('https://wa.me/254754992604', '_blank')">
+                    📞 Call: 0754 992 604
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview Section -->
+    <section class="blog-preview">
+        <div class="container">
+            <h2>Women's Health Insights</h2>
+            <p>Educational resources to help you make informed decisions</p>
+            <div class="blog-preview-grid">
+                <div class="blog-card">
+                    <h3>Understanding Pregnancy Tests</h3>
+                    <p>Learn how pregnancy tests work and when to take them for accurate results.</p>
+                    <a href="blog.html#post-1">Read More →</a>
+                </div>
+                <div class="blog-card">
+                    <h3>Miscarriage: What You Need to Know</h3>
+                    <p>Information about causes, symptoms, and how to get emotional support.</p>
+                    <a href="blog.html#post-2">Read More →</a>
+                </div>
+                <div class="blog-card">
+                    <h3>Safe Abortion Care in Kenya</h3>
+                    <p>Understanding your options and accessing safe, legal reproductive healthcare.</p>
+                    <a href="blog.html#post-3">Read More →</a>
+                </div>
+            </div>
+            <button class="view-all-btn" onclick="window.location.href='blog.html'">View All Articles</button>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-content">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Is my information really confidential?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, absolutely. Your privacy is our top priority. All consultations and personal information are kept completely confidential. We never share your information with anyone without your consent.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How much do your services cost?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Costs vary depending on the service. Pregnancy tests start from Ksh 50. Consultations and procedures have different pricing. Contact us via WhatsApp for specific pricing information.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What if I have questions after my consultation?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We provide follow-up support to ensure your safety and wellness throughout the process. You can reach us anytime via WhatsApp for questions or concerns.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Can I chat with someone confidentially?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! You can chat with our healthcare professionals via WhatsApp or book an online consultation. All conversations are private and confidential.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Are your products genuine?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. All our medical products are sourced from reliable, verified suppliers. We only offer products that meet quality and safety standards.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Is abortion legal in Kenya?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Abortion in Kenya is legally permitted under specific circumstances, particularly when the mother's health is at risk. We recommend consulting with healthcare professionals and checking current legal guidelines from the Kenyan Ministry of Health.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="contact-cta">
+        <div class="container">
+            <h2>Need Immediate Support?</h2>
+            <p>We're here to help. Reach out today for confidential guidance.</p>
+            <div class="contact-buttons">
+                <button class="contact-btn whatsapp" onclick="window.open('https://wa.me/254754992604', '_blank')">
+                    💬 Chat on WhatsApp
+                </button>
+                <button class="contact-btn call" onclick="window.location.href='tel:0754992604'">
+                    📞 Call: 0754 992 604
+                </button>
+                <button class="contact-btn email" onclick="window.location.href='contact.html'">
+                    📧 Send Message
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>💖 Pink Sanctuary</h3>
+                <p>Empowering women with trusted reproductive health information and support across Kenya.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services-pregnancy-testing.html">Pregnancy Testing</a></li>
+                    <li><a href="services-miscarriage.html">Miscarriage Support</a></li>
+                    <li><a href="services-abortion.html">Abortion Services</a></li>
+                    <li><a href="services-ultrasound.html">Ultrasound Scans</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📞 WhatsApp: 0754 992 604</p>
+                <p>📧 Email: info@pinksanctuary.ke</p>
+                <p>📍 Kenya</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pink Sanctuary. All rights reserved.</p>
+            <p class="disclaimer-footer">This website is dedicated to providing general reproductive health information relevant to women and girls in Kenya. The content shared on this platform is intended strictly for educational and informational purposes. Please consult a qualified healthcare professional for personalized medical advice. <a href="about.html#disclaimer">Read full disclaimer</a></p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeBookingModal()">&times;</button>
+            <h2>Book a Consultation</h2>
+            <form onsubmit="submitBooking(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="tel" placeholder="Your Phone Number" required>
+                <select required>
+                    <option value="">Select Service</option>
+                    <option value="pregnancy">Pregnancy Testing</option>
+                    <option value="miscarriage">Miscarriage Support</option>
+                    <option value="abortion">Abortion Services</option>
+                    <option value="ultrasound">Ultrasound Scan</option>
+                    <option value="general">General Consultation</option>
+                </select>
+                <textarea placeholder="Tell us a bit about your situation (optional)" rows="4"></textarea>
+                <button type="submit" class="submit-btn">Book Consultation</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
