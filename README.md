@@ -125,7 +125,7 @@ pinkk/
 
 All contact buttons are integrated with WhatsApp:
 - **WhatsApp Number**: 0754 992 604
-- **Email**: info@pinksanctuary.ke
+- **Email**: pinksanctuary@gmail.com
 - **Available**: 24/7 through messaging platforms
 
 ## 🚀 How to Use
